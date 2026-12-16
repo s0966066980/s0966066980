@@ -51,5 +51,3 @@
 
 <br />
 
-```zsh
-> check out my repos 👇
